@@ -183,7 +183,11 @@ class EmacsDmacs < Formula
   end
 
   service do
-    run [opt_bin/"emacs", "--fg-daemon"]
+    # Schedule Emacs like an app.  By default, macOS gives a service and all it
+    # starts a low priority and delays its timers.  `taskpolicy -a` only works
+    # together with the process type.
+    run ["/usr/sbin/taskpolicy", "-a", opt_bin/"emacs", "--fg-daemon"]
+    process_type :interactive
     # The PATH of the shell that installs the formula or starts the service
     environment_variables PATH: PATH.new(ORIGINAL_PATHS, std_service_path_env.split(":")).to_s
     keep_alive crashed: true
