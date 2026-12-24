@@ -157,7 +157,7 @@ class EmacsDmacs < Formula
     rm bin/"emacs"
     (bin/"emacs").write <<~SH
       #!/bin/bash
-      exec "#{opt_prefix}/Emacs.app/Contents/MacOS/Emacs" "$@"
+      exec "#{prefix}/Emacs.app/Contents/MacOS/Emacs" "$@"
     SH
   end
 
