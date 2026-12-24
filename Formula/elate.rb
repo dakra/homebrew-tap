@@ -3,8 +3,8 @@ class Elate < Formula
 
   desc "Emacs Lisp Automation Tool: spawn and drive sandboxed, observable Emacs sessions"
   homepage "https://github.com/dakra/elate"
-  url "https://files.pythonhosted.org/packages/93/57/e9718cac22b7f288f9fed10d85132a789a1986fdea08caeb97bbdb9beab4/elate-0.17.0.tar.gz"
-  sha256 "336c1e2facedee7a9793c434f627df7fc8cfa7aa74ae6b13823c05c6124b6b5a"
+  url "https://files.pythonhosted.org/packages/a6/9a/2a01e9f9cfb2c98bbe978639754e8180047a0f546f1c7cfb20a63ae6abd6/elate-0.18.0.tar.gz"
+  sha256 "9af37cb835885ba79530d7d52eacbf840e251a2ffbcd371e2d031ca2559070a2"
   license "GPL-3.0-or-later"
 
   # Rust builds pydantic-core, rpds-py, and cryptography (all pulled in by mcp).
