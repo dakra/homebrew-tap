@@ -1,8 +1,8 @@
 class EmacsDmacs < Formula
   desc "GNU Emacs fork that draws with the GPU"
   homepage "https://github.com/dakra/emacs-dmacs"
-  url "https://github.com/dakra/emacs-dmacs/archive/refs/tags/dmacs-32.0.50.20261225.tar.gz"
-  sha256 "2bc58875223c6547162b2df3acfeb5c4f2b2303782c5c7aaae81ec34ffabb7ab"
+  url "https://github.com/dakra/emacs-dmacs/archive/refs/tags/dmacs-32.0.50.20261225.1.tar.gz"
+  sha256 "a735bb3fe9060e4eaf04148e815281d28a777a9ff2236895276e6787167a3484"
   license "GPL-3.0-or-later"
   head "https://github.com/dakra/emacs-dmacs.git", branch: "dmacs"
 
