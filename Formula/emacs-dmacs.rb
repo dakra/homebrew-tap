@@ -159,6 +159,17 @@ class EmacsDmacs < Formula
       #!/bin/bash
       exec "#{prefix}/Emacs.app/Contents/MacOS/Emacs" "$@"
     SH
+
+    # The program of the service.  macOS shows its file name when it announces
+    # the service, and the name of the app in the list of background items.
+    # `taskpolicy -a` schedules Emacs like an app.  By default, macOS gives a
+    # service and all it starts a low priority and delays its timers.
+    service_script = app/"Contents/Resources/Emacs"
+    service_script.write <<~SH
+      #!/bin/bash
+      exec /usr/sbin/taskpolicy -a "#{prefix}/Emacs.app/Contents/MacOS/Emacs" "$@"
+    SH
+    chmod 0755, service_script
   end
 
   # The changes that Homebrew and `install` make to the apps break their
@@ -183,10 +194,8 @@ class EmacsDmacs < Formula
   end
 
   service do
-    # Schedule Emacs like an app.  By default, macOS gives a service and all it
-    # starts a low priority and delays its timers.  `taskpolicy -a` only works
-    # together with the process type.
-    run ["/usr/sbin/taskpolicy", "-a", opt_bin/"emacs", "--fg-daemon"]
+    run [opt_prefix/"Emacs.app/Contents/Resources/Emacs", "--fg-daemon"]
+    # `taskpolicy -a` in the script has no effect without this.
     process_type :interactive
     # The PATH of the shell that installs the formula or starts the service
     environment_variables PATH: PATH.new(ORIGINAL_PATHS, std_service_path_env.split(":")).to_s
