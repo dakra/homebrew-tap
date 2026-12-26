@@ -13,7 +13,7 @@ brew install dakra/tap/<name>
 |------|-------------|-------|
 | [autoraise](https://github.com/sbmpost/AutoRaise) | Focus-follows-mouse for macOS | Built with `OLD_ACTIVATION_METHOD` and `EXPERIMENTAL_FOCUS_FIRST`. Includes a `brew services` definition. |
 | [elate](https://github.com/dakra/elate) | Spawn and drive sandboxed, observable Emacs sessions | Requires an Emacs installation. |
-| [emacs-dmacs](https://github.com/dakra/emacs-dmacs) | GNU Emacs fork that draws with the GPU | Builds from source with native compilation. `--with-xwidgets` adds WebKit widgets, `--HEAD` builds the `dmacs` branch. Includes `Emacs.app`, `Emacs Client.app` and a `brew services` definition. |
+| [emacs-dmacs](https://github.com/dakra/emacs-dmacs) | GNU Emacs fork with LLM-written patches: GPU rendering, bug fixes, speed-ups | Builds from source with native compilation. `--with-xwidgets` adds WebKit widgets, `--HEAD` builds the `dmacs` branch. Includes `Emacs.app`, `Emacs Client.app` and a `brew services` definition. |
 | [goimapnotify](https://gitlab.com/shackra/goimapnotify) | Execute scripts on IMAP mailbox changes using IDLE | Service runs from `$HOME`. Also available in homebrew-core. |
 | [imapgoose](https://git.sr.ht/~whynothugo/ImapGoose) | Keep local Maildir directories synchronised with an IMAP server | Includes a `brew services` definition. |
 

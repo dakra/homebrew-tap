@@ -1,5 +1,5 @@
 class EmacsDmacs < Formula
-  desc "GNU Emacs fork that draws with the GPU"
+  desc "GNU Emacs fork with LLM-written patches: GPU rendering, bug fixes, speed-ups"
   homepage "https://github.com/dakra/emacs-dmacs"
   url "https://github.com/dakra/emacs-dmacs/archive/refs/tags/dmacs-32.0.50.20261225.1.tar.gz"
   sha256 "a735bb3fe9060e4eaf04148e815281d28a777a9ff2236895276e6787167a3484"
