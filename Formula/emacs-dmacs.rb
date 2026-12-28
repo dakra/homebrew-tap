@@ -1,8 +1,8 @@
 class EmacsDmacs < Formula
   desc "GNU Emacs fork with LLM-written patches: GPU rendering, bug fixes, speed-ups"
   homepage "https://github.com/dakra/emacs-dmacs"
-  url "https://github.com/dakra/emacs-dmacs/archive/refs/tags/dmacs-32.0.50.20261227.tar.gz"
-  sha256 "b6f94f08c92ea87aedc51ffd0878d635cfc3f4955aa74c04ed8832d25dd452a5"
+  url "https://github.com/dakra/emacs-dmacs/archive/refs/tags/dmacs-32.0.50.20261228.tar.gz"
+  sha256 "6fe629d9e81f82fd06fa79120553835920a9ba702e3ac4bbe6f9bc7e5e9dbce6"
   license "GPL-3.0-or-later"
   head "https://github.com/dakra/emacs-dmacs.git", branch: "dmacs"
 
